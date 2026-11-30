@@ -11,9 +11,9 @@ export const site = {
     'I am at the Argelander-Institut für Astronomie in Bonn, where I study star clusters and their tidal tails with direct N-body simulations. I also build AI agents and tools that help with research, and I enjoy taking them to hackathons with my team, Argelander.',
   location: 'Bonn, Germany',
   affiliation: 'Argelander-Institut für Astronomie, University of Bonn',
-  email: 'you@example.com',
+  email: 'herculewu@icloud.com',
   // Put an image in /public (e.g. public/avatar.jpg) and set its path here, or leave empty.
-  avatar: '',
+  avatar: '/avatar.jpg',
   // Path to a PDF of your CV in /public, or leave empty to hide the download button.
   cvPdf: '',
   links: [

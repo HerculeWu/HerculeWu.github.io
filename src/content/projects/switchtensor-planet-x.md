@@ -9,7 +9,7 @@ linkLabel: Open the app
 featured: true
 ---
 
-**Team Argelander** (Wenjie Wu, Zhengxu Hou) · NASA Space Apps Challenge 2026 · Challenge: *Planet X and SPHEREx* · Local event: Aachen
+**Team Argelander** (Wenjie Wu: backend and architecture; Zhengxu Hou) · NASA Space Apps Challenge 2026 · Challenge: *Planet X and SPHEREx* · Local event: Aachen
 
 [Watch the demo video](https://www.youtube.com/watch?v=BhHL5C2Zv-A)
 
