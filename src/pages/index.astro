@@ -16,10 +16,10 @@ const posts = (await getPosts()).slice(0, 5);
       <h1>{site.name}</h1>
       <p class="tagline">{site.tagline}</p>
       <p class="muted">{site.affiliation} · {site.location}</p>
+      <p class="muted">Email: <span class="email">{site.email}</span></p>
       <p>{site.intro}</p>
       <p class="hero-links">
         <a class="button" href="/cv/">View CV</a>
-        <a class="button ghost" href={`mailto:${site.email}`}>Email</a>
         {site.links.map((l) => <a class="button ghost" href={l.url} target="_blank" rel="me noopener">{l.label}</a>)}
       </p>
     </div>
