@@ -10,6 +10,13 @@ N-body simulations on supercomputers, and over the past year I have also been bu
 a desktop research workspace with a built-in AI assistant, multi-agent pipelines for running simulations, and
 hackathon projects with my team, Argelander.
 
+## Work experience
+
+**Technical consultant (part-time)** · Polaris-Walker · Oct 2026 – present
+
+- Advise the project lead on technical design and solve development problems.
+- Support the backend and system integration of an internal business system for a trading company, and help prepare client demos of an AI assistant product.
+
 ## Research experience
 
 **PhD Researcher** · University of Bonn, Argelander-Institut für Astronomie · Apr 2024 – present\
@@ -57,13 +64,6 @@ More details on the [projects page](/projects/).
 - **[ArgelanderSpace and sci-skills](/projects/argelander-research-stack/)** (since Jun 2026, open source). A local desktop research workspace with reading, a citation graph, plans, LaTeX writing and a built-in AI assistant, plus a Claude Code plugin that turns papers into argument graphs. TypeScript, React, Rust.
 - **[GOSIM 2026 Agentic Observer Hackathon](/projects/agentic-observer-hackathon/)** (Oct 2026). Team lead of Team Argelander; an autonomous agent that schedules a simulated spectroscopic sky survey. 5th place on the final leaderboard.
 - **[SwitchTensor, NASA Space Apps 2026](/projects/switchtensor-planet-x/)** (Nov 2026). Two-person team; I built the backend and architecture of a web app for finding moving and changing objects in NASA SPHEREx data, from scratch to launch in 48 hours.
-
-## Other experience
-
-**Technical consultant (part-time)** · Polaris-Walker · Oct 2026 – present
-
-- Advise the project lead on technical design and solve development problems.
-- Support the backend and system integration of an internal business system for a trading company, and help prepare client demos of an AI assistant product.
 
 ## Skills
 
