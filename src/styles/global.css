@@ -87,3 +87,4 @@ nav a.active, nav a:hover { color: var(--fg); text-decoration: none; }
   nav { gap: 0.7rem; }
   .brand { font-size: 1rem; }
 }
+.extra-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }

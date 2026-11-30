@@ -12,7 +12,7 @@ const { Content } = await render(project);
 const { title, summary, date, tags, repo, link } = project.data;
 const extra = [
   ...(repo ? [{ label: 'Code', url: repo }] : []),
-  ...(link ? [{ label: 'Website / paper', url: link }] : []),
+  ...(link ? [{ label: project.data.linkLabel ?? 'Website', url: link }] : []),
 ];
 ---
 <Post title={title} description={summary} date={date} tags={tags} extra={extra} back={{ href: '/projects/', label: 'Projects' }}>

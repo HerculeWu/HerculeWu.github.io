@@ -24,8 +24,8 @@ Thesis: *Placeholder thesis title on star cluster dynamics*. Advisor: Prof. Name
 
 ## Publications
 
-1. **Wu, H.**, Coauthor, A. (20XX). *Placeholder paper title.* Journal, Vol, Page. [arXiv](https://arxiv.org/)
-2. Coauthor, B., **Wu, H.** (20XX). *Another placeholder title.* Journal, Vol, Page.
+1. **Wu, W.**, Coauthor, A. (20XX). *Placeholder paper title.* Journal, Vol, Page. [arXiv](https://arxiv.org/)
+2. Coauthor, B., **Wu, W.** (20XX). *Another placeholder title.* Journal, Vol, Page.
 
 ## Talks and posters
 
