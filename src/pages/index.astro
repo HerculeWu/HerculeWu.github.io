@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import PostList from '../components/PostList.astro';
+import { site } from '../site.config';
+import { getProjects, getPosts } from '../lib';
+
+const projects = await getProjects();
+const featured = (projects.some((p) => p.data.featured) ? projects.filter((p) => p.data.featured) : projects).slice(0, 4);
+const posts = (await getPosts()).slice(0, 5);
+---
+<Base>
+  <section class="hero">
+    {site.avatar && <img class="avatar" src={site.avatar} alt={site.name} />}
+    <div>
+      <h1>{site.name}</h1>
+      <p class="tagline">{site.tagline}</p>
+      <p class="muted">{site.affiliation} · {site.location}</p>
+      <p>{site.intro}</p>
+      <p class="hero-links">
+        <a class="button" href="/cv/">View CV</a>
+        <a class="button ghost" href={`mailto:${site.email}`}>Email</a>
+        {site.links.map((l) => <a class="button ghost" href={l.url} target="_blank" rel="me noopener">{l.label}</a>)}
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Selected projects</h2><a href="/projects/">All projects →</a></div>
+    <div class="grid">{featured.map((p) => <ProjectCard project={p} />)}</div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Recent life notes</h2><a href="/life/">All posts →</a></div>
+    <PostList posts={posts} />
+  </section>
+</Base>

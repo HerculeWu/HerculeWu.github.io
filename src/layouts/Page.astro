@@ -1,0 +1,16 @@
+---
+// Layout for plain Markdown pages such as src/pages/cv.md
+import Base from './Base.astro';
+import { site } from '../site.config';
+const { frontmatter } = Astro.props;
+const showPdf = frontmatter.showPdf && site.cvPdf;
+---
+<Base title={frontmatter.title} description={frontmatter.description}>
+  <article class="prose">
+    <div class="page-head">
+      <h1>{frontmatter.title}</h1>
+      {showPdf && <a class="button" href={site.cvPdf} download>Download PDF</a>}
+    </div>
+    <slot />
+  </article>
+</Base>

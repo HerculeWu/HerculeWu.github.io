@@ -1,0 +1,28 @@
+---
+import Base from './Base.astro';
+interface Props {
+  title: string;
+  description?: string;
+  date: Date;
+  tags?: string[];
+  back: { href: string; label: string };
+  extra?: { label: string; url: string }[];
+  cover?: string;
+}
+const { title, description, date, tags = [], back, extra = [], cover } = Astro.props;
+---
+<Base title={title} description={description}>
+  <article class="prose">
+    <a class="back" href={back.href}>← {back.label}</a>
+    <h1>{title}</h1>
+    <p class="meta">
+      <time datetime={date.toISOString()}>{date.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+      {tags.length > 0 && <span> · {tags.join(', ')}</span>}
+    </p>
+    {extra.length > 0 && (
+      <p class="extra-links">{extra.map((e) => <a class="button" href={e.url} target="_blank" rel="noopener">{e.label}</a>)}</p>
+    )}
+    {cover && <img class="cover" src={cover} alt="" />}
+    <slot />
+  </article>
+</Base>
