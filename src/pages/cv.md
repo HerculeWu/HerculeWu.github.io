@@ -62,6 +62,7 @@ Grade 2.0 · Thesis: *Halo shapes from galaxy-galaxy-galaxy lensing*
 More details on the [projects page](/projects/).
 
 - **[ArgelanderSpace and sci-skills](/projects/argelander-research-stack/)** (since Jun 2026, open source). A local desktop research workspace with reading, a citation graph, plans, LaTeX writing and a built-in AI assistant, plus a Claude Code plugin that turns papers into argument graphs. TypeScript, React, Rust.
+- **[ds4: an 81 GB LLM on a 6 GB GPU](/projects/ds4-offload/)** (May–Jun 2026). Fork of the DwarfStar inference engine; I added an SSD → RAM → VRAM expert cache in CUDA/C that runs DeepSeek-V4-Flash on a consumer GPU, about 7× faster than the naive baseline.
 - **[GOSIM 2026 Agentic Observer Hackathon](/projects/agentic-observer-hackathon/)** (Oct 2026). Team lead of Team Argelander; an autonomous agent that schedules a simulated spectroscopic sky survey. 5th place on the final leaderboard.
 - **[SwitchTensor, NASA Space Apps 2026](/projects/switchtensor-planet-x/)** (Nov 2026). Two-person team; I built the backend and architecture of a web app for finding moving and changing objects in NASA SPHEREx data, from scratch to launch in 48 hours.
 
