@@ -1,13 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import PostList from '../components/PostList.astro';
 import { site } from '../site.config';
-import { getProjects, getPosts } from '../lib';
+import { getProjects } from '../lib';
 
 const projects = await getProjects();
 const featured = (projects.some((p) => p.data.featured) ? projects.filter((p) => p.data.featured) : projects).slice(0, 4);
-const posts = (await getPosts()).slice(0, 5);
 ---
 <Base>
   <section class="hero">
@@ -30,8 +28,4 @@ const posts = (await getPosts()).slice(0, 5);
     <div class="grid">{featured.map((p) => <ProjectCard project={p} />)}</div>
   </section>
 
-  <section>
-    <div class="section-head"><h2>Recent life notes</h2><a href="/life/">All posts →</a></div>
-    <PostList posts={posts} />
-  </section>
 </Base>

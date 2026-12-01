@@ -27,6 +27,5 @@ export const site = {
     { label: 'Home', href: '/' },
     { label: 'CV', href: '/cv/' },
     { label: 'Projects', href: '/projects/' },
-    { label: 'Life', href: '/life/' },
   ],
 };
