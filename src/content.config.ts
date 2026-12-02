@@ -18,4 +18,17 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { projects };
+// Life: one Markdown file per post in src/content/life/
+const life = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/life' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().optional(),
+    date: z.coerce.date(),
+    tags: z.array(z.string()).default([]),
+    cover: z.string().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { projects, life };
